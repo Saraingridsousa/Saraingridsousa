@@ -1,11 +1,11 @@
 
 <!-- HEADER -->
 
-<img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="assets/temas/banner.svg?v=2">
+<img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="assets/temas/banner.svg?v=3">
 
 <div align="center">
 
-<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="assets/temas/frase-animada.svg?v=2">
+<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="assets/temas/frase-animada.svg?v=3">
 
 </div>
 
