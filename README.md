@@ -67,14 +67,14 @@ I'm currently expanding my knowledge in Python, intelligent automation, AI agent
 
 <div align="center">
 
-<img height="165" alt="GitHub account statistics" src="assets/temas/estatisticas.svg">
-<img height="165" alt="Top languages by repository count" src="assets/temas/linguagens.svg">
+<img height="165" alt="GitHub account statistics" src="assets/temas/estatisticas-adaptavel.svg">
+<img height="165" alt="Top languages by repository count" src="assets/temas/linguagens-adaptavel.svg">
 
 </div>
 
 <div align="center">
 
-<img width="95%" alt="GitHub contribution activity over time" src="assets/temas/contribuicoes.svg">
+<img width="95%" alt="GitHub contribution activity over time" src="assets/temas/contribuicoes-adaptavel.svg">
 
 </div>
 
