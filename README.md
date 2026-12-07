@@ -67,15 +67,14 @@ I'm currently expanding my knowledge in Python, intelligent automation, AI agent
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Saraingridsousa&show_icons=true&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=9CA3AF&icon_color=A78BFA"/>
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saraingridsousa&layout=compact&hide_border=true&bg_color=00000000&title_color=A78BFA&text_color=9CA3AF"/>
+<img height="165" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=tokyonight" />
+<img height="165" alt="Top languages by repository count" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=tokyonight" />
 
 </div>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Saraingridsousa&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ddd6fe&area=true&hide_border=true"/>
+<img width="95%" alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=tokyonight" />
 
 </div>
 
