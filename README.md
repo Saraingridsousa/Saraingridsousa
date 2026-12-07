@@ -1,11 +1,11 @@
 
 <!-- HEADER -->
 
-<img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="assets/temas/banner.svg">
+<img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="assets/temas/banner.svg?v=2">
 
 <div align="center">
 
-<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="assets/temas/frase-animada.svg">
+<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="assets/temas/frase-animada.svg?v=2">
 
 </div>
 
@@ -96,4 +96,4 @@ I'm currently expanding my knowledge in Python, intelligent automation, AI agent
 
 </div>
 
-<img width="100%" alt="" src="assets/temas/rodape.svg">
+<img width="100%" alt="" src="assets/temas/rodape.svg?v=2">

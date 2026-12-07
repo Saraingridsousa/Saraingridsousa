@@ -1,5 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="854" height="200" viewBox="0 0 854 200">
-<style>.dark{display:none} @media (prefers-color-scheme:dark){.light{display:none} .dark{display:inline}}</style>
-<image class="light" width="854" height="200" xlink:href="data:image/svg+xml;base64,CiAgICAgIDxzdmcKICAgICAgICB3aWR0aD0iODU0IgogICAgICAgIGhlaWdodD0iMjAwIgogICAgICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIKICAgICAgICBzdHlsZT0iei1pbmRleDoxO3Bvc2l0aW9uOnJlbGF0aXZlIgogICAgICAgIHZpZXdCb3g9IjAgMCA4NTQgMjAwIgogICAgICA+CiAgICAgICAgPHN0eWxlPgogICAgICAudGV4dCB7ICAgZm9udC1zaXplOiA0OHB4OyAgIGZvbnQtd2VpZ2h0OiA3MDA7ICAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LFNlZ29lIFVJLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmLEFwcGxlIENvbG9yIEVtb2ppLFNlZ29lIFVJIEVtb2ppOyAgfSAuZGVzYyB7ICAgZm9udC1zaXplOiAxNXB4OyAgIGZvbnQtd2VpZ2h0OiA1MDA7ICAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LFNlZ29lIFVJLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmLEFwcGxlIENvbG9yIEVtb2ppLFNlZ29lIFVJIEVtb2ppOyAgfSAKICAgICAgLnRleHQsIC5kZXNjIHsgICBhbmltYXRpb246IGZhZGVJbiAxLjJzIGVhc2UtaW4tb3V0IGZvcndhcmRzOyAgfSBAa2V5ZnJhbWVzIGZhZGVJbiB7ICAgZnJvbSB7ICAgICBvcGFjaXR5OiAwOyAgIH0gICB0byB7ICAgICBvcGFjaXR5OiAxOyAgIH0gIH0gCiAgICA8L3N0eWxlPgogICAgICAgIDxkZWZzPgogICAgICAgICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRTlENUZGIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjQzA4NEZDIi8+CiAgICAgICAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICAgICAgPC9kZWZzPgogICAgICAgIAogICAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjcsIDEwMCkgc2NhbGUoMSwgMSkgdHJhbnNsYXRlKC00MjcsIC0xMDApIj4KICAgICAgICA8cGF0aCBkPSIiIGZpbGw9InVybCgjbGluZWFyKSIgb3BhY2l0eT0iMC40IiA+CiAgICAgICAgICA8YW5pbWF0ZQogICAgICAgICAgICAgIGF0dHJpYnV0ZU5hbWU9ImQiCiAgICAgICAgICAgICAgZHVyPSIyMHMiCiAgICAgICAgICAgICAgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiCiAgICAgICAgICAgICAga2V5VGltZXM9IjA7MC4zMzM7MC42Njc7MSIKICAgICAgICAgICAgICBjYWxjbW9kPSJzcGxpbmUiCiAgICAgICAgICAgICAga2V5U3BsaW5lcz0iMC4yIDAgMC4yIDE7MC4yIDAgMC4yIDE7MC4yIDAgMC4yIDEiCiAgICAgICAgICAgICAgYmVnaW49IjBzIgogICAgICAgICAgICAgIHZhbHVlcz0iTTAgMEwgMCAxMjBRIDIxMy41IDE2MCA0MjcgMTMwVCA4NTQgMTU1TCA4NTQgMCBaO00wIDBMIDAgMTQ1USAyMTMuNSAxNjAgNDI3IDE0MFQgODU0IDEzMEwgODU0IDAgWjtNMCAwTCAwIDE2NVEgMjEzLjUgMTM1IDQyNyAxNjVUIDg1NCAxMzBMIDg1NCAwIFo7TTAgMEwgMCAxMjBRIDIxMy41IDE2MCA0MjcgMTMwVCA4NTQgMTU1TCA4NTQgMCBaIj4KICAgICAgICAgIDwvYW5pbWF0ZT4KICAgICAgICA8L3BhdGg+CiAgICAgICAgPHBhdGggZD0iIiBmaWxsPSJ1cmwoI2xpbmVhcikiIG9wYWNpdHk9IjAuNCIgPgogICAgICAgICAgPGFuaW1hdGUKICAgICAgICAgICAgYXR0cmlidXRlTmFtZT0iZCIKICAgICAgICAgICAgZHVyPSIyMHMiCiAgICAgICAgICAgIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIgogICAgICAgICAgICBrZXlUaW1lcz0iMDswLjMzMzswLjY2NzsxIgogICAgICAgICAgICBjYWxjbW9kPSJzcGxpbmUiCiAgICAgICAgICAgIGtleVNwbGluZXM9IjAuMiAwIDAuMiAxOzAuMiAwIDAuMiAxOzAuMiAwIDAuMiAxIgogICAgICAgICAgICBiZWdpbj0iLTEwcyIKICAgICAgICAgICAgdmFsdWVzPSJNMCAwTCAwIDEzNVEgMjEzLjUgMTgwIDQyNyAxNTBUIDg1NCAxNjBMIDg1NCAwIFo7TTAgMEwgMCAxNTBRIDIxMy41IDEyMCA0MjcgMTIwVCA4NTQgMTQwTCA4NTQgMCBaO00wIDBMIDAgMTQ1USAyMTMuNSAxMjUgNDI3IDE1MFQgODU0IDE2NUwgODU0IDAgWjtNMCAwTCAwIDEzNVEgMjEzLjUgMTgwIDQyNyAxNTBUIDg1NCAxNjBMIDg1NCAwIFoiPgogICAgICAgICAgPC9hbmltYXRlPgogICAgICAgIDwvcGF0aD4KICAgICAgPC9nPgogICAgICAgICA8dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB4PSI1MCUiIHk9IjM1JSIgY2xhc3M9InRleHQiIHN0eWxlPSJmaWxsOiMzQjA3NjQ7IiBzdHJva2U9IiNub25lIiBzdHJva2Utd2lkdGg9IjEiID5TYXJhIEluZ3JpZDwvdGV4dD4KICAgICAgICA8dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB4PSI1MCUiIHk9IjU1JSIgY2xhc3M9ImRlc2MiIHN0eWxlPSJmaWxsOiMzQjA3NjQ7Ij5BdXRvbWF0aW9uIHwgRGF0YSB8IEFJIHwgU29mdHdhcmUgRGV2ZWxvcG1lbnQ8L3RleHQ+CiAgICAgIDwvc3ZnPgogICAg"/>
-<image class="dark" width="854" height="200" xlink:href="data:image/svg+xml;base64,CiAgICAgIDxzdmcKICAgICAgICB3aWR0aD0iODU0IgogICAgICAgIGhlaWdodD0iMjAwIgogICAgICAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgICAgICB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIKICAgICAgICBzdHlsZT0iei1pbmRleDoxO3Bvc2l0aW9uOnJlbGF0aXZlIgogICAgICAgIHZpZXdCb3g9IjAgMCA4NTQgMjAwIgogICAgICA+CiAgICAgICAgPHN0eWxlPgogICAgICAudGV4dCB7ICAgZm9udC1zaXplOiA0OHB4OyAgIGZvbnQtd2VpZ2h0OiA3MDA7ICAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LFNlZ29lIFVJLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmLEFwcGxlIENvbG9yIEVtb2ppLFNlZ29lIFVJIEVtb2ppOyAgfSAuZGVzYyB7ICAgZm9udC1zaXplOiAxNXB4OyAgIGZvbnQtd2VpZ2h0OiA1MDA7ICAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sQmxpbmtNYWNTeXN0ZW1Gb250LFNlZ29lIFVJLEhlbHZldGljYSxBcmlhbCxzYW5zLXNlcmlmLEFwcGxlIENvbG9yIEVtb2ppLFNlZ29lIFVJIEVtb2ppOyAgfSAKICAgICAgLnRleHQsIC5kZXNjIHsgICBhbmltYXRpb246IGZhZGVJbiAxLjJzIGVhc2UtaW4tb3V0IGZvcndhcmRzOyAgfSBAa2V5ZnJhbWVzIGZhZGVJbiB7ICAgZnJvbSB7ICAgICBvcGFjaXR5OiAwOyAgIH0gICB0byB7ICAgICBvcGFjaXR5OiAxOyAgIH0gIH0gCiAgICA8L3N0eWxlPgogICAgICAgIDxkZWZzPgogICAgICAgICAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgICAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMjQxNjNFIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjODg2N0M4Ii8+CiAgICAgICAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICAgICAgPC9kZWZzPgogICAgICAgIAogICAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjcsIDEwMCkgc2NhbGUoMSwgMSkgdHJhbnNsYXRlKC00MjcsIC0xMDApIj4KICAgICAgICA8cGF0aCBkPSIiIGZpbGw9InVybCgjbGluZWFyKSIgb3BhY2l0eT0iMC40IiA+CiAgICAgICAgICA8YW5pbWF0ZQogICAgICAgICAgICAgIGF0dHJpYnV0ZU5hbWU9ImQiCiAgICAgICAgICAgICAgZHVyPSIyMHMiCiAgICAgICAgICAgICAgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiCiAgICAgICAgICAgICAga2V5VGltZXM9IjA7MC4zMzM7MC42Njc7MSIKICAgICAgICAgICAgICBjYWxjbW9kPSJzcGxpbmUiCiAgICAgICAgICAgICAga2V5U3BsaW5lcz0iMC4yIDAgMC4yIDE7MC4yIDAgMC4yIDE7MC4yIDAgMC4yIDEiCiAgICAgICAgICAgICAgYmVnaW49IjBzIgogICAgICAgICAgICAgIHZhbHVlcz0iTTAgMEwgMCAxMjBRIDIxMy41IDE2MCA0MjcgMTMwVCA4NTQgMTU1TCA4NTQgMCBaO00wIDBMIDAgMTQ1USAyMTMuNSAxNjAgNDI3IDE0MFQgODU0IDEzMEwgODU0IDAgWjtNMCAwTCAwIDE2NVEgMjEzLjUgMTM1IDQyNyAxNjVUIDg1NCAxMzBMIDg1NCAwIFo7TTAgMEwgMCAxMjBRIDIxMy41IDE2MCA0MjcgMTMwVCA4NTQgMTU1TCA4NTQgMCBaIj4KICAgICAgICAgIDwvYW5pbWF0ZT4KICAgICAgICA8L3BhdGg+CiAgICAgICAgPHBhdGggZD0iIiBmaWxsPSJ1cmwoI2xpbmVhcikiIG9wYWNpdHk9IjAuNCIgPgogICAgICAgICAgPGFuaW1hdGUKICAgICAgICAgICAgYXR0cmlidXRlTmFtZT0iZCIKICAgICAgICAgICAgZHVyPSIyMHMiCiAgICAgICAgICAgIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIgogICAgICAgICAgICBrZXlUaW1lcz0iMDswLjMzMzswLjY2NzsxIgogICAgICAgICAgICBjYWxjbW9kPSJzcGxpbmUiCiAgICAgICAgICAgIGtleVNwbGluZXM9IjAuMiAwIDAuMiAxOzAuMiAwIDAuMiAxOzAuMiAwIDAuMiAxIgogICAgICAgICAgICBiZWdpbj0iLTEwcyIKICAgICAgICAgICAgdmFsdWVzPSJNMCAwTCAwIDEzNVEgMjEzLjUgMTgwIDQyNyAxNTBUIDg1NCAxNjBMIDg1NCAwIFo7TTAgMEwgMCAxNTBRIDIxMy41IDEyMCA0MjcgMTIwVCA4NTQgMTQwTCA4NTQgMCBaO00wIDBMIDAgMTQ1USAyMTMuNSAxMjUgNDI3IDE1MFQgODU0IDE2NUwgODU0IDAgWjtNMCAwTCAwIDEzNVEgMjEzLjUgMTgwIDQyNyAxNTBUIDg1NCAxNjBMIDg1NCAwIFoiPgogICAgICAgICAgPC9hbmltYXRlPgogICAgICAgIDwvcGF0aD4KICAgICAgPC9nPgogICAgICAgICA8dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB4PSI1MCUiIHk9IjM1JSIgY2xhc3M9InRleHQiIHN0eWxlPSJmaWxsOiNGRkZGRkY7IiBzdHJva2U9IiNub25lIiBzdHJva2Utd2lkdGg9IjEiID5TYXJhIEluZ3JpZDwvdGV4dD4KICAgICAgICA8dGV4dCB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB4PSI1MCUiIHk9IjU1JSIgY2xhc3M9ImRlc2MiIHN0eWxlPSJmaWxsOiNGRkZGRkY7Ij5BdXRvbWF0aW9uIHwgRGF0YSB8IEFJIHwgU29mdHdhcmUgRGV2ZWxvcG1lbnQ8L3RleHQ+CiAgICAgIDwvc3ZnPgogICAg"/>
-</svg>
+
+      <svg
+        width="854"
+        height="200"
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        style="z-index:1;position:relative"
+        viewBox="0 0 854 200"
+      >
+        <style>
+      .text {   font-size: 48px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 15px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } 
+      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  } 
+    </style>
+        <defs>
+              <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#24163E"/><stop offset="100%" stop-color="#8867C8"/>
+              </linearGradient>
+            </defs>
+        
+      <g transform="translate(427, 100) scale(1, 1) translate(-427, -100)">
+        <path d="" fill="url(#linear)" opacity="0.4" >
+          <animate
+              attributeName="d"
+              dur="20s"
+              repeatCount="indefinite"
+              keyTimes="0;0.333;0.667;1"
+              calcmod="spline"
+              keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+              begin="0s"
+              values="M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z;M0 0L 0 145Q 213.5 160 427 140T 854 130L 854 0 Z;M0 0L 0 165Q 213.5 135 427 165T 854 130L 854 0 Z;M0 0L 0 120Q 213.5 160 427 130T 854 155L 854 0 Z">
+          </animate>
+        </path>
+        <path d="" fill="url(#linear)" opacity="0.4" >
+          <animate
+            attributeName="d"
+            dur="20s"
+            repeatCount="indefinite"
+            keyTimes="0;0.333;0.667;1"
+            calcmod="spline"
+            keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+            begin="-10s"
+            values="M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z;M0 0L 0 150Q 213.5 120 427 120T 854 140L 854 0 Z;M0 0L 0 145Q 213.5 125 427 150T 854 165L 854 0 Z;M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z">
+          </animate>
+        </path>
+      </g>
+         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="35%" class="text" style="fill:#FFFFFF;" stroke="#none" stroke-width="1" >Sara Ingrid</text>
+        <text text-anchor="middle" dominant-baseline="middle" x="50%" y="55%" class="desc" style="fill:#FFFFFF;">Automation | Data | AI | Software Development</text>
+      <style>@media (prefers-color-scheme:light){#linear stop:first-child {stop-color:#E9D5FF} #linear stop:last-child {stop-color:#C084FC} .text,.desc {fill:#3B0764!important}}</style></svg>
+    
