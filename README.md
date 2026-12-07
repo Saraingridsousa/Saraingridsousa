@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="https://raw.githubusercontent.com/Saraingridsousa/Saraingridsousa/c974bd95c995c94f03a5fc94b5ac54de438fc5d4/assets/temas/frase-animada.svg">
+<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="https://raw.githubusercontent.com/Saraingridsousa/Saraingridsousa/9ecc1cdecd62c713a48d12a9ec2f531ae37ddafc/assets/temas/frase-animada.svg">
 
 </div>
 
