@@ -1,13 +1,13 @@
 
 <!-- HEADER -->
 
-<img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24163E,100:8867C8&amp;height=200&amp;section=header&amp;text=Sara%20Ingrid&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Automation%20%7C%20Data%20%7C%20AI%20%7C%20Software%20Development&amp;descAlignY=55&amp;descSize=15#gh-dark-mode-only">
-<img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9D5FF,100:C084FC&amp;height=200&amp;section=header&amp;text=Sara%20Ingrid&amp;fontSize=48&amp;fontColor=3B0764&amp;fontAlignY=35&amp;desc=Automation%20%7C%20Data%20%7C%20AI%20%7C%20Software%20Development&amp;descAlignY=55&amp;descSize=15#gh-light-mode-only">
+<a href="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24163E,100:8867C8&amp;height=200&amp;section=header&amp;text=Sara%20Ingrid&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Automation%20%7C%20Data%20%7C%20AI%20%7C%20Software%20Development&amp;descAlignY=55&amp;descSize=15#gh-dark-mode-only"><img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24163E,100:8867C8&amp;height=200&amp;section=header&amp;text=Sara%20Ingrid&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Automation%20%7C%20Data%20%7C%20AI%20%7C%20Software%20Development&amp;descAlignY=55&amp;descSize=15"></a>
+<a href="https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9D5FF,100:C084FC&amp;height=200&amp;section=header&amp;text=Sara%20Ingrid&amp;fontSize=48&amp;fontColor=3B0764&amp;fontAlignY=35&amp;desc=Automation%20%7C%20Data%20%7C%20AI%20%7C%20Software%20Development&amp;descAlignY=55&amp;descSize=15#gh-light-mode-only"><img width="100%" alt="Sara Ingrid | Automation, Data, AI and Software Development" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9D5FF,100:C084FC&amp;height=200&amp;section=header&amp;text=Sara%20Ingrid&amp;fontSize=48&amp;fontColor=3B0764&amp;fontAlignY=35&amp;desc=Automation%20%7C%20Data%20%7C%20AI%20%7C%20Software%20Development&amp;descAlignY=55&amp;descSize=15"></a>
 
 <div align="center">
 
-<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+solutions;Automating+processes;Transforming+data+into+insights;Always+learning+and+creating#gh-dark-mode-only">
-<img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=6B21A8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+solutions;Automating+processes;Transforming+data+into+insights;Always+learning+and+creating#gh-light-mode-only">
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+solutions;Automating+processes;Transforming+data+into+insights;Always+learning+and+creating#gh-dark-mode-only"><img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+solutions;Automating+processes;Transforming+data+into+insights;Always+learning+and+creating"></a>
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=6B21A8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+solutions;Automating+processes;Transforming+data+into+insights;Always+learning+and+creating#gh-light-mode-only"><img alt="Building intelligent solutions, automating processes, transforming data into insights, and always learning and creating." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=6B21A8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+solutions;Automating+processes;Transforming+data+into+insights;Always+learning+and+creating"></a>
 
 </div>
 
@@ -69,17 +69,17 @@ I'm currently expanding my knowledge in Python, intelligent automation, AI agent
 
 <div align="center">
 
-<img height="165" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=tokyonight#gh-dark-mode-only">
-<img height="165" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=buefy#gh-light-mode-only">
-<img height="165" alt="Top languages by repository count" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=tokyonight#gh-dark-mode-only">
-<img height="165" alt="Top languages by repository count" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=buefy#gh-light-mode-only">
+<a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=tokyonight#gh-dark-mode-only"><img height="165" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=tokyonight"></a>
+<a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=buefy#gh-light-mode-only"><img height="165" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Saraingridsousa&amp;theme=buefy"></a>
+<a href="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=tokyonight#gh-dark-mode-only"><img height="165" alt="Top languages by repository count" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=tokyonight"></a>
+<a href="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=buefy#gh-light-mode-only"><img height="165" alt="Top languages by repository count" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Saraingridsousa&amp;theme=buefy"></a>
 
 </div>
 
 <div align="center">
 
-<img width="95%" alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=tokyonight#gh-dark-mode-only">
-<img width="95%" alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=buefy#gh-light-mode-only">
+<a href="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=tokyonight#gh-dark-mode-only"><img width="95%" alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=tokyonight"></a>
+<a href="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=buefy#gh-light-mode-only"><img width="95%" alt="GitHub contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Saraingridsousa&amp;theme=buefy"></a>
 
 </div>
 
@@ -101,5 +101,5 @@ I'm currently expanding my knowledge in Python, intelligent automation, AI agent
 
 </div>
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24163E,100:8867C8&amp;height=100&amp;section=footer#gh-dark-mode-only">
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9D5FF,100:C084FC&amp;height=100&amp;section=footer#gh-light-mode-only">
+<a href="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24163E,100:8867C8&amp;height=100&amp;section=footer#gh-dark-mode-only"><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:24163E,100:8867C8&amp;height=100&amp;section=footer"></a>
+<a href="https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9D5FF,100:C084FC&amp;height=100&amp;section=footer#gh-light-mode-only"><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:E9D5FF,100:C084FC&amp;height=100&amp;section=footer"></a>
